@@ -5,12 +5,12 @@ Nasdaq 100 futures (NQ=F): 28,272.50 (+120.50, +0.43%) -- money flowing into tec
 US Dollar Index (DXY): 106.06 (-0.20, -0.19%) -- money flowing out of the dollar -- Mild [3h: +0.05%, Flat, flat] [3d: -0.09%, Flat, flat] [30d: +3.06%, Medium, up]
 Gold futures (GC=F): 3,646.70 (-10.80, -0.30%) -- money flowing out of gold -- Mild [3h: -0.46%, Medium, down] [3d: +0.30%, Flat, flat] [30d: -8.84%, Medium, down]
 WTI Crude Oil futures (CL=F): 80.93 (+0.09, +0.11%) -- little change / roughly flat [3h: -0.15%, Flat, flat] [3d: -1.23%, Mild, down] [30d: -6.47%, Medium, down]
-Bitcoin (BTC-USD): 48,639.82 (+1,636.96, +3.48%) -- money flowing into BTC -- Heavy [3h: -2.15%, Heavy, down] [3d: +8.13%, Heavy, up] [30d: -18.59%, Medium, down]
+Bitcoin (BTC-USD): 49,071.84 (+2,068.98, +4.40%) -- money flowing into BTC -- Heavy [3h: +1.04%, Medium, up] [3d: +9.09%, Heavy, up] [30d: -17.87%, Medium, down]
 
 In: equities (medium), tech/Nasdaq equities (medium), BTC (heavy).
 Out: the dollar (mild), gold (mild).
 Flat: Treasury notes (flat), crude oil (flat).
-As of: 2026-12-24 18:51 UTC (yfinance/Yahoo real-time feed).
+As of: 2026-12-24 23:31 UTC (yfinance/Yahoo real-time feed).
 Automated informational snapshot, not financial advice.
 
 Futures watchlist (hourly OHLC, last 30 days -- bar count varies by symbol's trading calendar):
@@ -52,7 +52,7 @@ Futures watchlist (hourly OHLC, last 30 days -- bar count varies by symbol's tra
   HE=F    Lean Hogs            58.925 (+6.875, +13.21%)  [144h]  ▂▂▅▅▅▅▂▂▅▅▅▅▂▂▅▅▅▂▂▂▅▅▄▄▁▁▄▄▄▁▁▁▄▄▂▂▅▅▅▅▃▃▇▇▇▄▃▃▆▆▅▂▃▃▆▆▆▂▂▃▆▆▆▆▃▃▆▆▆▃▃▃▆▆▆▆▃▃▇▇▇▇▃▃▇▆▆▆▃▃▇▇██▃▃▇▄▇▇▇▇▆▆▆▆▆▆▆▆▆▆▅▅▅▅▅▅▅▆▆▆▆▆▆▆▆▆▆▆▆▆▅▅▆▇▇▆▇▇▆▆▆▆
   LE=F    Live Cattle          226.700 (+5.925, +2.68%)  [146h]  ▃▃▅▆▆▆▄▄▆▆▆▆▅▅▇▇▇▇▅▅▇█▇▇▅▅▆▆▆▆▄▅▇▇▄▅▇▆▆▄▅▅▇▇▇▅▄▄▅▅▄▃▃▂▄▄▄▅▂▂▄▃▃▃▂▂▄▄▄▄▂▁▂▂▃▃▁▁▃▃▃▃▁▁▂▃▃▃▁▁▂▂▂▂▂▂▃▃▃▁▁▁▃▂▃▁▁▁▂▂▂▂▁▁▂▂▂▂▂▂▃▄▃▃▂▃▅▅▅▅▃▃▅▅▅▅▃▃▅▄▅▅▄▄▆▆
   -- Softs --
-  CC=F    Cocoa                5,700.000 (+750.000, +15.15%)  [224h]  ▁▃▂▁▂▂▂▂▂▂▁▂▃▃▃▄▃▃▃▃▄▃▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▄▃▃▃▃▄▄▄▄▄▅▅▄▅▄▄▃▃▃▂▂▂▂▂▂▃▂▃▃▃▃▃▄▄▄▄▅▄▄▄▄▄▄▃▃▃▄▄▄▃▄▄▄▄▄▄▄▄▄▄▄▅▄▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▃▂▃▂▂▃▂▂▂▂▂▂▂▂▃▃▂▂▃▃▃▃▃▃▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▃▄▄▄▄▄▅▅▅▅▅▅▅▅▆▅▅▅▆▆▆▆▆▇█▇▇▇▇▇▇▆▆▇▇▅▇▇▇▆▆▆▆▆▆▆▆▆
+  CC=F    Cocoa                5,697.000 (+747.000, +15.09%)  [223h]  ▁▃▂▁▂▂▂▂▂▂▁▂▃▃▃▄▃▃▃▃▄▃▂▃▃▃▃▃▃▃▄▄▄▄▄▄▄▄▃▃▃▃▄▄▄▄▄▅▅▄▅▄▄▃▃▃▂▂▂▂▂▂▃▂▃▃▃▃▃▄▄▄▄▅▄▄▄▄▄▄▃▃▃▄▄▄▃▄▄▄▄▄▄▄▄▄▄▄▅▄▅▅▅▅▅▅▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▃▃▃▃▂▃▂▂▃▂▂▂▂▂▂▂▂▃▃▂▂▃▃▃▃▃▃▂▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▃▃▃▃▄▄▃▄▄▄▄▄▅▅▅▅▅▅▅▅▆▅▅▅▆▆▆▆▆▇█▇▇▇▇▇▇▆▆▇▇▅▇▇▇▆▆▆▆▆▆▆▆
   KC=F    Coffee               293.500 (+14.950, +5.37%)  [224h]  ▄▄▄▄▄▄▄▄▄▄▃▃▃▃▃▃▃▂▂▃▃▃▃▃▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▂▃▂▂▂▄▄▃▄▅▃▃▃▃▂▂▂▂▂▂▂▂▁▁▂▁▁▁▂▁▁▁▂▁▁▂▂▂▂▂▃▃▃▃▃▃▂▃▃▃▃▂▂▂▂▁▂▂▁▁▂▂▂▂▂▂▁▁▂▂▃▃▂▄▃▃▃▃▄▃▃▄▄▃▃▃▃▃▃▃▄▃▃▃▃▃▂▃▃▃▂▄▃▃▂▂▃▃▃▂▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▃▃▃▄▄▄▄▄▃▄▅▃▃▆▆▆▆▆▆▆▆▆▄▅▅▅▆▅▆▆▆▆▄▆▆▅▅▆▅▅▅▅▄▅▅▆▅▆▇█▇▇▇▇▇▇
   CT=F    Cotton               88.200 (+8.600, +10.80%)  [252h]  ▁▁▁▁▁▁▁▁▁▁▁▂▂▂▁▂▂▂▂▂▃▃▃▃▄▄▄▅▅▆▆▆▅▅▅▆▆▅▅▆▆▆▆▆▆▆▅▆▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▇▇▇▇▇▇▆▆▆▇▇▇▆▆▆▆▆▆▆▇▇▇▇▇▇▆▆▆▇▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▇▆▇▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▅
   LBS=F   Lumber               DATA UNAVAILABLE
